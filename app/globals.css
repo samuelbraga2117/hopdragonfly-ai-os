@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Base look for the whole app: light background, dark readable text. */
+body {
+  @apply bg-white text-slate-900 antialiased;
+}
